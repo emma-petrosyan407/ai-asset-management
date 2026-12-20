@@ -56,9 +56,9 @@ experiment = results["experiment_metrics"]
 outcomes = results["client_outcomes"]
 
 assert len(monthly) == 12
-assert segments["clients"].sum() == 5000
-assert outcomes["clients"].sum() == 5000
-assert experiment["interactions"].sum() == 19098
+assert segments["clients"].sum() == len(pd.read_csv(DATA / "clients.csv"))
+assert outcomes["clients"].sum() == segments["clients"].sum()
+assert experiment["interactions"].sum() == len(pd.read_csv(DATA / "interactions.csv"))
 
 assert np.allclose(
     monthly["opening_aum"]
@@ -99,7 +99,7 @@ print("Annual fee revenue:",
 
 print("Annual churn rate:",
       round(monthly.churned_clients.sum()
-            / 5000 * 100, 2), "%")
+            / outcomes["clients"].sum() * 100, 2), "%")
 
 print("\n=== AI VS CONTROL ===")
 print(experiment.to_string(index=False))
