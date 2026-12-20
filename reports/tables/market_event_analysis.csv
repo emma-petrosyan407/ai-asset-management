@@ -1,0 +1,25 @@
+event_type,severity,experiment_group,interactions,avg_response_minutes,acceptance_rate_pct,suitability_rate_pct,data_type
+Currency movement,High,AI,642,16.68,56.23,97.82,synthetic
+Currency movement,High,Control,652,51.41,46.63,94.94,synthetic
+Currency movement,Low,AI,972,17.0,56.38,97.43,synthetic
+Currency movement,Low,Control,872,51.46,47.48,94.5,synthetic
+Currency movement,Medium,AI,841,16.58,54.1,97.38,synthetic
+Currency movement,Medium,Control,847,51.1,45.57,95.28,synthetic
+Earnings,High,AI,430,18.23,52.79,98.14,synthetic
+Earnings,High,Control,426,52.4,48.59,93.9,synthetic
+Earnings,Low,AI,723,17.09,57.26,96.4,synthetic
+Earnings,Low,Control,725,52.55,45.52,94.62,synthetic
+Earnings,Medium,AI,1454,17.31,54.81,96.77,synthetic
+Earnings,Medium,Control,1445,52.09,46.23,95.09,synthetic
+Market correction,High,AI,295,17.17,51.19,97.97,synthetic
+Market correction,High,Control,325,49.69,48.0,96.0,synthetic
+Market correction,Low,AI,990,16.78,55.56,97.37,synthetic
+Market correction,Low,Control,909,49.72,47.85,95.27,synthetic
+Market correction,Medium,AI,870,16.87,54.83,96.9,synthetic
+Market correction,Medium,Control,878,51.8,43.28,94.08,synthetic
+Rate decision,High,AI,333,16.76,56.76,97.6,synthetic
+Rate decision,High,Control,348,50.86,43.68,93.97,synthetic
+Rate decision,Low,AI,1133,17.22,53.49,97.53,synthetic
+Rate decision,Low,Control,1151,51.35,44.83,95.31,synthetic
+Rate decision,Medium,AI,930,17.25,52.58,96.77,synthetic
+Rate decision,Medium,Control,907,52.79,47.85,95.59,synthetic

@@ -1,0 +1,4 @@
+scenario,implementation_cost_rub,total_cost_rub,total_benefits_rub,net_benefit_rub,npv_rub,roi_pct,payback_years,discount_rate_pct,positive_npv,data_type
+Pessimistic,8000000,18384605.0,692302.5,-17692302.5,-15004536.986498132,-96.23433573905994,,18.0,False,scenario_model
+Base,6000000,13231821.0,8772930.38632977,-4458890.61367023,-5051758.589547655,-33.69823861485301,,18.0,False,scenario_model
+Optimistic,4000000,9473998.0,22758202.96292178,13284204.96292178,8165603.442780606,140.2175191816779,0.9869630668780583,18.0,True,scenario_model

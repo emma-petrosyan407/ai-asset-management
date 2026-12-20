@@ -1,0 +1,4 @@
+scenario,implementation_cost,annual_fixed_cost,ai_cost_per_interaction,active_minutes_saved,hourly_staff_cost,cash_realization,churn_reduction_pp,fee_rate,contribution_margin,adoption
+Pessimistic,8000000,3000000,50,5,1200,0.25,0.0,0.01,0.7,"[0.3, 0.5, 0.65]"
+Base,6000000,2000000,30,15,1200,0.6,1.0,0.01,0.7,"[0.5, 0.75, 0.9]"
+Optimistic,4000000,1500000,20,25,1200,0.8,2.0,0.01,0.7,"[0.65, 0.9, 1.0]"

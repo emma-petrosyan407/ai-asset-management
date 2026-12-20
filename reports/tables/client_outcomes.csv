@@ -1,0 +1,3 @@
+experiment_group,clients,churned_clients,annual_churn_pct,net_flow,fee_revenue,initial_aum,final_aum,data_type
+AI,2500,224,8.96,-622706805.4499999,93629061.1,9168582162.58,9332229884.63,synthetic
+Control,2500,255,10.2,-548257537.64,93859891.83,9196924632.5,9439129496.05,synthetic

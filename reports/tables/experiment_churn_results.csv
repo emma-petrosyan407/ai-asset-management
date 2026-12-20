@@ -1,0 +1,2 @@
+metric,ai_clients,control_clients,ai_churn_pct,control_churn_pct,effect_pp,relative_change_pct,ci_lower_pp,ci_upper_pp,p_value,significant,data_type
+Annual client churn,2500,2500,8.959999999999999,10.2,-1.2399999999999993,-12.156862745098035,-2.871246853353593,0.391246853353594,0.14937491704033792,False,synthetic
