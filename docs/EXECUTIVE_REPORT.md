@@ -3,93 +3,100 @@
 
 ### Business objective
 
-Evaluate the financial feasibility of AI-assisted
-client servicing in an asset management company.
-
-The analysis focuses on operational efficiency,
-client retention, recommendation suitability
-and incremental financial value.
+Evaluate the financial feasibility of AI adoption
+in an asset management company and identify
+the conditions required for profitable implementation.
 
 ### Analytical scope
 
 - 5,000 synthetic clients
 - 60,000 monthly client observations
-- 19,098 service interactions
-- RUB 18.37 billion in initial AUM
-- RUB 187.49 million in annual fee revenue
+- 19,098 client interactions
+- Client segmentation and AUM analysis
+- Statistical experiment evaluation
+- Three-year financial forecasting
+- Sensitivity analysis
+- Monte Carlo simulation
+- Interactive investment simulator
+
+### Financial results
+
+| Scenario | NPV | ROI |
+|---|---:|---:|
+| Pessimistic | -15.00M RUB | -96.23% |
+| Base | -3.72M RUB | -18.03% |
+| Optimistic | +11.51M RUB | +195.17% |
+
+Discount rate: 18%.
+The model excludes taxes and terminal value.
 
 ### Key findings
 
-The synthetic experiment illustrates potential
-improvements in response time and recommendation
-acceptance.
+1. Full-scale AI implementation is not financially
+   justified under the base-case assumptions.
 
-However, these improvements are embedded in the
-data generation assumptions and do not establish
-real-world AI effectiveness.
+2. The break-even active time saving is approximately
+   25.76 minutes per interaction, holding other
+   base-case assumptions constant.
 
-The simulated difference in client churn is not
-statistically significant at the 5% level.
+3. Without retention benefits, base-case NPV
+   decreases to approximately -6.02M RUB.
 
-### Financial feasibility
+4. In the illustrative Monte Carlo simulation,
+   98.66% of 10,000 simulated outcomes have
+   negative NPV under the specified input distributions.
 
-| Scenario | NPV, RUB million | ROI |
-|---|---:|---:|
-| Pessimistic | -15.00 | -96.23% |
-| Base | -5.05 | -33.70% |
-| Optimistic | 8.17 | 140.22% |
-
-The optimistic scenario achieves simple payback
-in approximately 0.99 years.
-
-The base scenario does not recover the investment
-within the three-year modeling horizon.
-
-Under base assumptions, break-even requires
-approximately 29.6 active employee minutes saved
-per AI-assisted interaction.
-
-Without the assumed retention benefit, base NPV
-decreases to approximately RUB -6.02 million.
+5. Faster customer response does not necessarily
+   translate into equivalent employee cost savings.
 
 ### Management recommendation
 
-Decision: controlled pilot before full-scale rollout.
+Conduct a limited, controlled pilot before committing
+to full-scale implementation.
 
-1. Measure actual active employee time savings.
-2. Estimate incremental retention through a
-   randomized controlled experiment.
-3. Monitor recommendation suitability and compliance.
-4. Measure the conversion of saved labor time
-   into actual financial savings.
-5. Recalculate NPV using observed pilot results.
+The pilot should measure:
 
-Full-scale implementation should be considered
-only after financial and operational criteria
-have been validated.
+- Active employee time saved
+- Actual realization of labor cost savings
+- Customer retention
+- Recommendation acceptance
+- Recommendation suitability
+- Human review requirements
+- AI operating costs
 
-### Risk management
+### Investment decision criteria
 
-- Recommendation suitability and human oversight
-- Client data confidentiality
-- Model errors and inappropriate recommendations
-- Implementation and maintenance costs
-- Uncertain adoption and retention effects
-- Difference between time savings and cash savings
+Proceed to full-scale implementation only if:
+
+- Updated risk-adjusted NPV is positive.
+- Operational savings are empirically supported.
+- Customer protection and suitability requirements
+  are satisfied.
+- Implementation and operating costs are validated.
+- Downside financial risks are acceptable.
 
 ### Limitations
 
-All business observations are synthetic.
-Financial results are scenario estimates rather
-than realized company outcomes.
+All business data are synthetic.
 
-The project evaluates a proposed AI implementation.
-It does not demonstrate a deployed production AI model.
+Experimental results demonstrate analytical methods
+rather than actual causal effects of AI adoption.
 
-The financial model uses a three-year pre-tax horizon
-without terminal value.
+Financial scenarios are modeled estimates,
+not realized company performance.
 
-The dashboard simulator matches the displayed base
-scenario results. Full parameter-level equivalence
-has not yet been established.
+Monte Carlo results depend on illustrative input
+distributions and are not calibrated probabilities
+of real-world investment losses.
 
+The project evaluates AI adoption economics.
+It does not implement a production AI system.
+
+### Conclusion
+
+The recommended strategy is evidence-based,
+controlled AI adoption rather than immediate
+full-scale deployment.
+
+The investment decision should be reconsidered
+after collecting empirical pilot results.

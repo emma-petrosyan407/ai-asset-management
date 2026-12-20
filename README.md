@@ -1,98 +1,159 @@
 # AI Asset Management
-### AI Adoption & Financial Decision Analytics
+### Business Analytics, Financial Modeling & Investment Decision Support
 
 ## Project Overview
 
-An analytical portfolio project evaluating the
-business and financial feasibility of AI-assisted
-client servicing in asset management.
+An end-to-end analytical project evaluating the
+economic feasibility of artificial intelligence
+adoption in an asset management company.
 
-The project combines business analytics,
-financial modeling, experimental design,
-SQL and interactive business intelligence.
+The objective is to determine whether AI adoption
+creates sufficient business value to justify
+implementation and operating costs.
 
-## Business Problem
+## Executive Summary
 
-Can AI-assisted servicing improve operational
-efficiency and client retention while generating
-positive incremental financial value?
+The analysis suggests that immediate full-scale
+implementation is not financially justified
+under the base-case assumptions.
 
-## Data
+A controlled pilot is recommended before
+committing to a full-scale investment.
 
-The project uses reproducible synthetic data:
+| Scenario | Three-year NPV | ROI |
+|---|---:|---:|
+| Pessimistic | -15.00M RUB | -96.23% |
+| Base | -3.72M RUB | -18.03% |
+| Optimistic | +11.51M RUB | +195.17% |
+
+Key findings:
+
+- Break-even active time saving: 25.76 minutes
+  per interaction under base-case assumptions.
+- Base-case NPV without retention benefits:
+  -6.02M RUB.
+- Negative NPV in 98.66% of illustrative
+  Monte Carlo simulations.
+
+## Dataset
+
+The reproducible synthetic dataset includes:
 
 - 5,000 clients
 - 60,000 monthly client observations
-- 19,098 service interactions
+- 19,098 client interactions
 - 240 market events
-- RUB 18.37 billion in initial AUM
-- RUB 187.49 million in annual fee revenue
 
 ## Analytical Framework
 
-- Data generation and quality validation
-- SQL-based business analytics
-- Client segmentation and AUM analysis
-- AI versus control group comparison
-- Statistical hypothesis testing
-- Experimental design and sample size planning
-- Three-year financial modeling
-- NPV, ROI and payback analysis
-- Break-even analysis
-- Sensitivity analysis across 49 scenarios
+### 1. Data Engineering and SQL
 
-## Financial Results
+- Synthetic data generation
+- Relational data structure
+- SQL transformations and aggregations
+- Data quality and financial reconciliation
 
-| Scenario | NPV | ROI |
-|---|---:|---:|
-| Pessimistic | -15.00M RUB | -96.23% |
-| Base | -5.05M RUB | -33.70% |
-| Optimistic | +8.17M RUB | +140.22% |
+### 2. Client and Business Analytics
 
-The base scenario requires approximately
-29.6 active employee minutes saved per
-AI-assisted interaction to achieve break-even.
+- Assets under management (AUM)
+- Client segmentation
+- Net capital flows
+- Management fee revenue
+- Customer retention and churn
+- Operational efficiency
 
-## Business Recommendation
+### 3. Statistical Analysis
 
-Conduct a controlled pilot before committing
-to full-scale implementation.
+- Treatment and control group comparison
+- Hypothesis testing
+- Confidence intervals
+- Client-level aggregation
+- Statistical power and sample size planning
 
-Validate actual labor savings, incremental
-retention, recommendation suitability and
-the conversion of operational improvements
-into financial benefits.
+### 4. Financial Modeling
 
-## Interactive Dashboard
+- Three-year investment model
+- Discounted cash flow analysis
+- NPV, ROI and payback period
+- Operational cost savings
+- Customer retention economics
+- Scenario and break-even analysis
 
-Four analytical modules:
+### 5. Risk and Uncertainty
+
+- Sensitivity analysis
+- Monte Carlo simulation
+- 10,000 simulated outcomes
+- Downside risk assessment
+- Alternative retention assumptions
+
+### 6. Business Intelligence
+
+Interactive Streamlit dashboard with seven pages:
 
 1. Executive Overview
-2. Analytical Results
-3. Financial Impact
-4. Investment Simulator
+2. Client Analytics
+3. Experiment Analysis
+4. Financial Impact
+5. Risk & Sensitivity
+6. Investment Simulator
+7. Methodology
 
-The simulator supports interactive changes
-to implementation costs, labor savings,
-retention assumptions and discount rates.
+The investment simulator supports seven
+adjustable financial and operational parameters.
 
 ## Technology Stack
 
-Python, Pandas, NumPy, SQL, SciPy,
-Streamlit, Plotly and Git.
+- Python
+- SQL / SQLite
+- Pandas
+- NumPy
+- SciPy
+- Jupyter Notebook
+- Streamlit
+- Plotly
+- Git / GitHub
+- unittest
 
-## Installation
+## Project Structure
 
-Create and activate a Python virtual environment,
-then install the project dependencies:
+    src/          Data generation and analytical models
+    sql/          SQL transformations
+    notebooks/    Exploratory and financial analysis
+    dashboard/    Interactive Streamlit application
+    tests/        Automated tests
+    docs/         Methodology and business recommendations
+    reports/      Generated analytical outputs
 
-    pip install -r requirements.txt
+## Quality Assurance
 
-Generate synthetic data:
+| Validation | Result |
+|---|---:|
+| Automated tests | 15/15 |
+| Financial reconciliation | 9/9 |
+| Simulator business logic | 7/7 |
+| Simulator numerical reconciliation | 49/49 |
+| Dashboard regression | 7/7 |
+| Clean-copy dashboard validation | 7/7 |
+| Fresh environment pipeline | Passed |
 
-    python src/generate_data.py
+## How to Run
 
-Run the complete analytical pipeline:
+Clone the repository:
+
+    git clone https://github.com/emma-petrosyan407/ai-asset-management.git
+    cd ai-asset-management
+
+Create a virtual environment:
+
+    python3 -m venv .venv
+    source .venv/bin/activate
+
+Install dependencies:
+
+    python -m pip install -r requirements.txt
+
+Generate data and run the analytical pipeline:
 
     bash run_pipeline.sh
 
@@ -100,34 +161,53 @@ Launch the dashboard:
 
     python -m streamlit run dashboard/app.py
 
-## Quality Assurance
-
-- Synthetic data validation
-- SQL calculation validation
-- Financial model validation
-- Dashboard page tests: 4/4 passed
-- Base scenario simulator reconciliation
+Generated datasets and intermediate outputs
+are recreated by the analytical pipeline.
 
 ## Documentation
 
-- [Project Charter](docs/PROJECT_CHARTER.md)
 - [Executive Decision Report](docs/EXECUTIVE_REPORT.md)
+- [Project Charter](docs/PROJECT_CHARTER.md)
+- [Statistical Review](docs/STATISTICAL_REVIEW.md)
+- [Financial Review](docs/FINANCE_REVIEW.md)
+- [Uncertainty Analysis](docs/UNCERTAINTY.md)
 
 ## Limitations
 
 All business data are synthetic.
 
-Financial outcomes are modeled estimates,
-not realized company results.
+Experimental findings demonstrate statistical
+methods and do not establish real-world AI
+effectiveness.
 
-Synthetic experiments do not establish
-real-world AI effectiveness.
+Financial results represent modeled scenarios,
+not realized company performance.
 
-The project evaluates AI adoption rather
-than implementing a production AI system.
+Monte Carlo probabilities depend on illustrative
+input distributions.
+
+This project evaluates the economics of AI adoption
+rather than implementing a production AI system.
 
 ## Author
 
 Emma Petrosyan
-Faculty of Economics, Lomonosov Moscow State University
 
+Faculty of Economics
+Lomonosov Moscow State University
+
+## Dashboard Preview
+
+Interactive Streamlit dashboard with seven analytical pages.
+
+![Executive Overview](docs/screenshots/01_overview.png)
+
+### Dashboard pages
+
+- [Executive Overview](docs/screenshots/01_overview.png)
+- [Client Analytics](docs/screenshots/02_clients.png)
+- [Experiment Analysis](docs/screenshots/03_experiment.png)
+- [Financial Impact](docs/screenshots/04_finance.png)
+- [Risk & Sensitivity](docs/screenshots/05_risk.png)
+- [Investment Simulator](docs/screenshots/06_simulator.png)
+- [Methodology](docs/screenshots/07_methodology.png)
