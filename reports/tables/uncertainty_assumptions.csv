@@ -1,0 +1,7 @@
+,low,mode,high
+implementation_cost,4000000.0,6000000.0,8000000.0
+annual_fixed_cost,1500000.0,2000000.0,3000000.0
+active_minutes_saved,5.0,15.0,25.0
+cash_realization,0.25,0.6,0.8
+ai_cost_per_interaction,20.0,30.0,50.0
+churn_reduction_pp,-1.0,1.0,2.0

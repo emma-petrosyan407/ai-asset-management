@@ -10,7 +10,7 @@ def validate(s, n, aum, interactions, discount):
     for x in [s["cash_realization"],s["fee_rate"],s["contribution_margin"],s.get("baseline_churn",.102),*s["adoption"]]:
         if not 0 <= x <= 1:
             raise ValueError("Invalid fraction")
-    if not s["adoption"] or not 0 <= s["churn_reduction_pp"] <= 100*s.get("baseline_churn",.102):
+    if not s["adoption"] or not -100*(1-s.get("baseline_churn",.102)) <= s["churn_reduction_pp"] <= 100*s.get("baseline_churn",.102):
         raise ValueError("Invalid adoption or churn reduction")
 
 def evaluate(s, n_clients, initial_aum, annual_interactions, discount_rate=0.18):
